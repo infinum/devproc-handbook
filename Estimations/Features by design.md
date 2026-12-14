@@ -1,4 +1,4 @@
-Projects with a well defined strategy and workflow often come with a set of wireframes, or even design pages prepared in [Figma](www.figma.com). These give client-side developers easy access and insight into the properties of frontend components that are rendered on the page, as well as their style.
+Projects with a well defined strategy and workflow often come with a set of wireframes, or even design pages prepared in [Figma](https://www.figma.com). These give client-side developers easy access and insight into the properties of frontend components that are rendered on the page, as well as their style.
 
 ### Think outside the box
 More often than not, the design focuses on these aspects of the data represented on the page:
