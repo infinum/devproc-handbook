@@ -4,7 +4,7 @@ Not all projects will or should follow all the points from this guideline. But i
 
 ## Using Git
 
-Before you can start using Git, you need to do a setup of SSH keys which is described in the [Git basics - SSH keys](/books/devproc/git/git-basics-and-source-code-versioning#ssh-keys) chapter.
+Before you can start using Git, you need to do a setup of SSH keys which is described in the [Git basics - SSH keys](/devproc/git/git-basics-and-source-code-versioning#ssh-keys) chapter.
 
 ### Creating a repository
 

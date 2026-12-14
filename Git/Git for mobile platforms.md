@@ -6,7 +6,7 @@ We use a variant of the [Git Flow](https://www.atlassian.com/git/tutorials/compa
 
 ![Git Flow](/img/using_git/git-flow.svg)
 
-On most of our projects, we will use `main` as the main branch, and `develop` will not be used. All development will be done on the `main` branch. Each release is **tagged** with the version number described in [Using Git](/books/devproc/git/using-git) chapter.
+On most of our projects, we will use `main` as the main branch, and `develop` will not be used. All development will be done on the `main` branch. Each release is **tagged** with the version number described in [Using Git](/devproc/git/using-git) chapter.
 
 We noticed that only one of them is used actively when having both `main` and `develop` branches. Since we have tags on release commits, having a branch that only contains published code seems unnecessary. That is why, for simplicity, we only keep the `main` branch as the main branch and track releases via tags.
 
@@ -46,11 +46,11 @@ The main branches in this flow are:
 
 ## Pull requests
 
-Each pull request must have an automatic check - running tests or building the app if your project doesn’t have tests. Setup on GitHub is described in the general rules of this handbook. While setting up Bitrise Checks on projects, you have [Android](/books/android/ci-and-code-analysis/continuous-integration) and [iOS](/books/ios/bitrise-ci/pull-request-ci-check) handbook chapters.
+Each pull request must have an automatic check - running tests or building the app if your project doesn’t have tests. Setup on GitHub is described in the general rules of this handbook. While setting up Bitrise Checks on projects, you have Android and iOS handbook chapters.
 
 ## Deployment
 
-Deployment is done via tags and Bitrise CI/CD. You can find the chapters on setting up Bitrise on your project here for: [Android](/books/android/bitrise) & [iOS](/books/ios/bitrise-ci/general-intro).
+Deployment is done via tags and Bitrise CI/CD. You can find the chapters on setting up Bitrise on your project here for: Android & iOS.
 
 Again, sync with another platform as much as possible. Few stuff that should be defined and synced:
 
